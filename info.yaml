@@ -36,7 +36,7 @@ pinout:
   ui[7]: "in_b[3]"
 
   # Outputs
- uo[0]: "out[0]"
+  uo[0]: "out[0]"
   uo[1]: "out[1]"
   uo[2]: "out[2]"
   uo[3]: "out[3]"
